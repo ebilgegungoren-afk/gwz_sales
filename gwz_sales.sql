@@ -5,4 +5,4 @@
  FROM `x-landing-473618-p5.course14.gwz_sales`
  GROUP BY date_date
  add_purchase_cost
- ORDER BY date_date
+ ORDER BY date_date DESC
